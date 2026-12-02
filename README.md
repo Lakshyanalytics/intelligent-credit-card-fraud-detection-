@@ -172,7 +172,7 @@ The framework generates the following analytical outputs:
 ```text
 Credit-Card-Fraud-Detection/
 │
-├── Accertify_Fraud_Decision_Sciences_Project.ipynb
+├── Credit_Fraud_Risk.ipynb
 │
 └── README.md
 ```
